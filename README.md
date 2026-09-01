@@ -6,10 +6,10 @@ A comprehensive SQL-driven solution for inventory management optimization using 
 
 ## Meet Our Team
 
-- **Rahul Jat**
-- **Pranav Jori**  
-- **Vanshita Bihani**  
-- **Arpit Kumar** 
+- **Babita Verma**
+- ****  
+- ****  
+- **** 
 
 *Team StockSmart - Summer Project 2025, CA IIT Guwahati*
 
