@@ -51,7 +51,7 @@ Urban Retail Co., a growing retail chain, faced inventory management inefficienc
 ## Project Structure
 
 ```
-SQL-Inventory-Analytics-Project/
+SQL-Driven-Inventory-Analytics-/
 ├── dashboard.py              # Main Streamlit application
 ├── requirements.txt          # Python dependencies
 ├── README.md                # Project documentation
@@ -103,8 +103,8 @@ The project utilizes a denormalized inventory forecasting dataset with the follo
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/rahuljat27/SQL-Inventory-Analytics-Project.git
-cd SQL-Inventory-Analytics-Project
+git clone https://github.com/babita-18/SQL-Driven-Inventory-Analytics-.git
+cd SQL-Driven-Inventory-Analytics-
 ```
 
 2. **Install dependencies:**
@@ -260,7 +260,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 For questions, suggestions, or collaboration opportunities:
 
-- **Project Repository**: [GitHub](https://github.com/rahuljat27/SQL-Inventory-Analytics-Project)
+- **Project Repository**: [GitHub](https://github.com/babita-18/SQL-Driven-Inventory-Analytics-)
 - **Live Dashboard**: [Streamlit App](https://summer-project-2025-ca-iit-guwahati-cjyzxcfoczvcuhjh.streamlit.app)
 
 
