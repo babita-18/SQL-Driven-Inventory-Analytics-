@@ -2,7 +2,7 @@
 
 A comprehensive SQL-driven solution for inventory management optimization using advanced analytics and machine learning.
 
-**Live Dashboard**: [View Interactive Dashboard](https://summer-project-2025-ca-iit-guwahati-cjyzxcfoczvcuhjh.streamlit.app)
+**Live Dashboard**: [View Interactive Dashboard](https://sql-inventory.streamlit.app/)
 
 ## Meet Our Team
 
